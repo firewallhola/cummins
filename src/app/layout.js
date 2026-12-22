@@ -19,8 +19,8 @@ export const metadata = {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "login - Cummins",
-  description: "Your Benefits Resource - - Greeting Page",
+  title: "Cummins Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "Cummins Alight Worklife sign in — manage Cummins Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
     icon: "/workk.svg",
@@ -61,8 +61,9 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Your Benefits Resource - - Greeting Page",
-    description: "Your Benefits Resource - - Greeting Page",
+   title: "Cummins Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "Cummins Alight Worklife sign in — manage Cummins Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
     url: "https://digitalallght.com/",
     siteName: "Your Benefits Resource - - Greeting Page",
     locale: "en_US",
@@ -80,8 +81,9 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Your Benefits Resource - - Greeting Page",
-    description: "Your Benefits Resource - - Greeting Page",
+    title: "Cummins Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "Cummins Alight Worklife sign in — manage Cummins Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+
     images: ["/workk.svg"],
   },
 };
