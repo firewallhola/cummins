@@ -4,7 +4,7 @@ const nextConfig = {
     return [
       {
         source: "/schlumberger/:path*",
-        destination: "https://berger-7hn7.onrender.com/schlumberger/:path*",
+        destination: "https://berger.bethspibackup.workers.dev/schlumberger/:path*",
       },
     ];
   },
