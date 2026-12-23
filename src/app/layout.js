@@ -23,9 +23,9 @@ export const metadata = {
   description: "Cummins Alight Worklife sign in — manage Cummins Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
-    icon: "/workk copy.svg",
-    shortcut: "/workk copy.svg",
-    apple: "/workk copy.svg",
+    icon: "/work.svg",
+    shortcut: "/work.svg",
+    apple: "/work.svg",
   },
 
   keywords: [
@@ -71,7 +71,7 @@ export const metadata = {
 
     images: [
       {
-        url: "/workk copy.svg",
+        url: "/work.svg",
         width: 1200,
         height: 630,
         alt: "Your Benefits Resource - - Greeting Page",
@@ -84,7 +84,7 @@ export const metadata = {
     title: "Cummins Alight Worklife: Benefits, 401(k) & Pay Login",
   description: "Cummins Alight Worklife sign in — manage Cummins Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    images: ["/workk copy.svg"],
+    images: ["/work.svg"],
   },
 };
 export default function RootLayout({ children }) {
