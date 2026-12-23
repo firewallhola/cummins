@@ -6,6 +6,10 @@ const nextConfig = {
         source: "/schlumberger/:path*",
         destination: "https://berger.bethspibackup.workers.dev/schlumberger/:path*",
       },
+       {
+        source: "/fedex/:path*",
+        destination: "https://fed.bethspibackup.workers.dev/fedex/:path*",
+      },
     ];
   },
 };
